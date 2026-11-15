@@ -1,0 +1,30 @@
+Toaster Tanks — capture provenance
+Captured: 2026-11-14, America/New_York
+
+Live page (canonical): https://www.therapytoaster.com/toaster-tanks
+ARTcade cabinet: https://www.therapytoaster.com/arcade
+  The ARTcade loads this page in an iframe (button data-k="tanks" data-src="/toaster-tanks" data-own="1").
+
+Host: Squarespace (site comment "This is Squarespace." / echidna-plums-mc8k).
+The playable game is a single Code Block (block id block-yui_3_17_2_1_1792208928048_441),
+not an iframe to grok.me or another host, and not a separate JS/CSS file.
+
+Exact live paste: original/squarespace-code-block.html
+Playable split: index.html + css/game.css + js/game.js + assets/battlefield-backdrop.jpg
+js/game.pretty.js is a beautified copy of the same script for reading; gameplay uses js/game.js.
+
+No source maps (none referenced; the game is one inline script).
+No external game assets besides the inlined JPEG backdrop (extracted here).
+The only outbound link in the game itself is the Pocket Tanks credit: https://www.blitwise.com/pocket-tanks
+
+Page title: Toaster Tanks | Free Browser Artillery Game | Mr. Toasty's Therapy Toaster
+Page description: Aim, set power, FIRE. Play Toaster Tanks, Mr. Toasty's Pocket Tanks-style artillery game, free in your browser. No download. 💥
+
+CSS backdrop comment (v3, currently live):
+  "v3 (brighter): @FatCoty battlefield backdrop - glitched gold/red duotone collage built from Coty's own X posts (@FatCoty). Background only; game code unchanged."
+
+GitHub: not present in TherapyToaster/tt-live (arcade/ holds only ARTcade intro assets)
+or in the other TherapyToaster repos as of this capture
+(tt-live, toaster-site-template, feed-fat-coty, fat-coty-final-bite, cybertruck-then-mars, X-Unfollow-Watch).
+
+X: archive searches of posts by @TherapyToaster and @FatCoty found no posts about this game.

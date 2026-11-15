@@ -1,0 +1,44 @@
+.fe-block:has(#toaster-tanks){grid-column:2/-2 !important}
+
+#toaster-tanks{background:#05070d;color:#dee3de;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;padding:12px;border:1px solid #2a2a1a;border-radius:10px;box-sizing:border-box;width:100%;max-width:100%;overflow:hidden;outline:none}
+#toaster-tanks *{box-sizing:border-box}
+#toaster-tanks .tt-title{margin:0 0 8px;text-align:center;color:#c5a834;font-size:28px;letter-spacing:4px;font-weight:800}
+#toaster-tanks .tt-hud{display:flex;gap:8px;align-items:center;justify-content:space-between;margin-bottom:8px}
+#toaster-tanks .tt-pl{flex:1 1 0;min-width:0}
+#toaster-tanks .tt-p2{text-align:right}
+#toaster-tanks .tt-name{width:100%;max-width:150px;background:transparent;border:1px solid #333;border-radius:4px;color:#dee3de;font:inherit;font-weight:700;padding:2px 4px}
+#toaster-tanks .tt-p1 .tt-name{color:#c5a834}
+#toaster-tanks .tt-p2 .tt-name{color:#ff5a5a;text-align:right}
+#toaster-tanks .tt-bar{height:8px;background:#222;border-radius:4px;margin:4px 0;overflow:hidden}
+#toaster-tanks .tt-bar i{display:block;height:100%;width:100%;background:#c5a834}
+#toaster-tanks .tt-p2 .tt-bar i{background:#b00000;margin-left:auto}
+#toaster-tanks .tt-sc{font-size:12px}
+#toaster-tanks .tt-mid{text-align:center;font-size:13px;flex:0 0 auto}
+#toaster-tanks .tt-wind{color:#c5a834;font-weight:700}
+#toaster-tanks .tt-stage{width:100%;aspect-ratio:16/9;background:#05070d;border:1px solid #333;border-radius:6px;overflow:hidden}
+#toaster-tanks canvas{display:block;width:100%;height:100%;touch-action:none}
+#toaster-tanks .tt-status{text-align:center;margin:6px 0;min-height:20px;font-weight:600}
+#toaster-tanks .tt-row{display:flex;align-items:center;gap:8px;margin:4px 0}
+#toaster-tanks .tt-row label{flex:0 0 92px;font-size:14px}
+#toaster-tanks .tt-row input{flex:1 1 auto;min-width:0;accent-color:#c5a834;height:28px}
+#toaster-tanks .tt-weps,#toaster-tanks .tt-btns{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0;align-items:center}
+#toaster-tanks button{background:#141824;color:#dee3de;border:1px solid #c5a834;border-radius:6px;padding:8px 10px;font:inherit;font-size:14px;cursor:pointer;touch-action:manipulation;user-select:none;-webkit-user-select:none}
+#toaster-tanks button.on{background:#c5a834;color:#05070d;font-weight:700}
+#toaster-tanks button:disabled{opacity:.4;cursor:default}
+#toaster-tanks .tt-fire{background:#c5a834;color:#05070d;font-weight:800;padding:8px 18px}
+#toaster-tanks .tt-fuel{font-size:13px;min-width:64px;text-align:center}
+#toaster-tanks .tt-help{font-size:12px;opacity:.7;margin:6px 0}
+#toaster-tanks .tt-credit{text-align:center;font-size:13px;margin:8px 0 0}
+#toaster-tanks .tt-credit a{color:#c5a834}
+
+/* v3 (brighter): @FatCoty battlefield backdrop - glitched gold/red duotone collage built from Coty's own X posts (@FatCoty). Background only; game code unchanged. */
+:root{--tt-bg:url("../assets/battlefield-backdrop.jpg")}
+#toaster-tanks{position:relative;isolation:isolate;background-color:#05070d;background-image:linear-gradient(180deg,rgba(5,7,13,.36) 0%,rgba(5,7,13,.42) 40%,rgba(5,7,13,.48) 100%),var(--tt-bg);background-size:auto,cover;background-position:0 0,center 35%;background-repeat:no-repeat;border-color:#5a4a16;box-shadow:0 0 0 1px #000,0 0 26px rgba(176,0,0,.28)}
+#toaster-tanks::before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:repeating-linear-gradient(0deg,rgba(0,0,0,.22) 0 1px,transparent 1px 3px);border-radius:inherit}
+#toaster-tanks .tt-title{text-shadow:-2px 0 #b00000,2px 0 #6b5a14,0 0 14px rgba(197,168,52,.45)}
+#toaster-tanks .tt-hud,#toaster-tanks .tt-ctrl,#toaster-tanks .tt-status,#toaster-tanks .tt-help,#toaster-tanks .tt-credit{background:rgba(5,7,13,.80);border-radius:6px;padding:4px 6px}
+#toaster-tanks .tt-title{display:table;margin:0 auto 8px;background:rgba(5,7,13,.72);border-radius:6px;padding:2px 14px}
+#toaster-tanks .tt-status,#toaster-tanks .tt-help,#toaster-tanks .tt-credit{text-shadow:0 1px 2px #000,0 0 6px #000}
+#toaster-tanks .tt-stage{box-shadow:0 0 0 1px #000,0 0 22px rgba(197,168,52,.18)}
+body:has(#toaster-tanks) .page-section:has(#toaster-tanks){background-color:#05070d !important;background-image:linear-gradient(180deg,rgba(5,7,13,.30),rgba(5,7,13,.42)),repeating-linear-gradient(0deg,rgba(0,0,0,.22) 0 1px,transparent 1px 3px),var(--tt-bg) !important;background-size:auto,auto,cover !important;background-position:0 0,0 0,center top !important;background-repeat:no-repeat,repeat,no-repeat !important}
+body:has(#toaster-tanks) .page-section:has(#toaster-tanks) .section-background,body:has(#toaster-tanks) .page-section:has(#toaster-tanks) .section-border{display:none !important}

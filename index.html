@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Toaster Tanks | Free Browser Artillery Game | Mr. Toasty's Therapy Toaster</title>
+  <meta name="description" content="Aim, set power, FIRE. Play Toaster Tanks, Mr. Toasty's Pocket Tanks-style artillery game, free in your browser. No download. 💥">
+  <link rel="canonical" href="https://www.therapytoaster.com/toaster-tanks">
+  <link rel="stylesheet" href="css/game.css">
+  <style>
+    html, body {
+      margin: 0;
+      min-height: 100%;
+      background: #05070d;
+    }
+    .page-section {
+      min-height: 100vh;
+      padding: 16px 12px 24px;
+      box-sizing: border-box;
+    }
+    .fe-block {
+      max-width: 1100px;
+      margin: 0 auto;
+    }
+  </style>
+</head>
+<body>
+  <div class="page-section">
+    <div class="fe-block">
+      <div id="toaster-tanks" tabindex="0">
+        <h2 class="tt-title">TOASTER TANKS</h2>
+        <div class="tt-hud">
+          <div class="tt-pl tt-p1"><input class="tt-name" data-i="0" value="Toasty" maxlength="12" aria-label="Player 1 name"><div class="tt-bar"><i></i></div><span class="tt-sc"></span></div>
+          <div class="tt-mid"><div class="tt-round"></div><div class="tt-wind"></div></div>
+          <div class="tt-pl tt-p2"><input class="tt-name" data-i="1" value="Crusty" maxlength="12" aria-label="Player 2 name"><div class="tt-bar"><i></i></div><span class="tt-sc"></span></div>
+        </div>
+        <div class="tt-stage"><canvas class="tt-canvas"></canvas></div>
+        <div class="tt-status"></div>
+        <div class="tt-ctrl">
+          <div class="tt-row"><label>Angle <b class="tt-av"></b></label><input type="range" class="tt-ang" min="0" max="180" step="1" aria-label="Angle"></div>
+          <div class="tt-row"><label>Power <b class="tt-pv"></b></label><input type="range" class="tt-pow" min="5" max="100" step="1" aria-label="Power"></div>
+          <div class="tt-weps"></div>
+          <div class="tt-btns"><button class="tt-ml" type="button">&#9664; Move</button><span class="tt-fuel"></span><button class="tt-mr" type="button">Move &#9654;</button><button class="tt-fire" type="button">FIRE</button><button class="tt-new" type="button">New Game</button></div>
+        </div>
+        <p class="tt-help">Keys: &larr;/&rarr; angle, &uarr;/&darr; power, A/D move, Space fire, 1-6 weapon. Click the game first to use keys.</p>
+        <p class="tt-credit"><a href="https://www.blitwise.com/pocket-tanks" target="_blank" rel="noopener">Love this? Get the real Pocket Tanks</a></p>
+      </div>
+    </div>
+  </div>
+  <script src="js/game.js"></script>
+</body>
+</html>
