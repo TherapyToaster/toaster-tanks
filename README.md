@@ -1,9 +1,20 @@
 # Toaster Tanks
 
-Local backup of Coty's 2-player artillery game, captured from the live Squarespace page.
+A 2-player, Pocket Tanks-style artillery game: Toasty vs Crusty, toast-themed weapons, wind, and destructible terrain.
 
-- **Play it live:** https://www.therapytoaster.com/toaster-tanks
-- **ARTcade cabinet:** https://www.therapytoaster.com/arcade (loads the page above in an iframe)
-- **Play this copy:** from this folder, run `python3 -m http.server` and open http://127.0.0.1:8000/
+This repo is a backup of the original Squarespace code block from the live page.
 
-See NOTES.md for the code read and remake plan. This folder was not pushed to GitHub.
+- **Live URL:** https://www.therapytoaster.com/toaster-tanks
+- **ARTcade cabinet:** https://www.therapytoaster.com/arcade (loads the live page in an iframe)
+
+## Run it locally
+
+From this folder:
+
+```bash
+python3 -m http.server
+```
+
+Then open http://127.0.0.1:8000/
+
+The exact live paste is in `original/squarespace-code-block.html`. See `NOTES.md` for a code read and remake plan.
